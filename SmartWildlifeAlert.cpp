@@ -33,9 +33,9 @@
 // ──────────────────────────────────────────────────────────
 //  BLYNK CREDENTIALS  (must come BEFORE Blynk headers)
 // ──────────────────────────────────────────────────────────
-#define BLYNK_TEMPLATE_ID   "TMPL36ydDv0_n"
+#define BLYNK_TEMPLATE_ID   ""
 #define BLYNK_TEMPLATE_NAME "Wildlife Protector"
-#define BLYNK_AUTH_TOKEN    "MELjdMvAEUXmgyR_Qqnz0DWso8NOnxCu"
+#define BLYNK_AUTH_TOKEN    ""
 
 // ──────────────────────────────────────────────────────────
 //  LIBRARY INCLUDES
